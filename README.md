@@ -70,4 +70,3 @@ Figure 2 is a photographic plate and is not made by code.
 
 Code: MIT (`LICENSE`). The new Subathu leaf scores: CC BY 4.0. Third-party data keep the terms of their sources.
 
-The code was written with the help of Claude (Anthropic).
