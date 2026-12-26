@@ -1,0 +1,6 @@
+measure,typical_error,R2
+Mean annual temperature (C),2.443,0.853
+Growing-season rain (cm),66.995,0.464
+Three wettest months (cm),41.681,0.26
+Three driest months (cm),10.158,0.277
+Wet:dry ratio (factor),2.619,0.036

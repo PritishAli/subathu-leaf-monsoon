@@ -1,0 +1,178 @@
+Sample.name,region,MAT_observed,MAT_predicted,ratio_observed,ratio_predicted
+12.5 km Munar,India,16.693,24.506,8.667,12.094
+Akagawa Spa Honshu,Japan,4.866,9.989,2.079,5.575
+Alamos Sonora,Mexico,23.7,20.242,22.421,5.616
+Amagi-toge Honshu,Japan,12.772,7.828,3.324,4.226
+Amarkantak,India,21.662,20.353,30.948,7.548
+Anbo-west Yakushima,Japan,19.35,19.52,2.311,3.081
+Aoba Honshu,Japan,11.259,10.21,4.399,6.042
+Arakawa Dam Yakushima,Japan,15.432,14.797,2.571,3.335
+Arendtsville Pennsylvania,EastUS,11.041,7.881,1.291,3.724
+Auburn California,PacificUS,15.596,16.72,25.775,2.595
+Avon Park Florida,EastUS,22.352,22.254,3.807,5.049
+"Baie d'Magenta, New Caledonia",Pacific,23.135,23.123,3.027,3.485
+Baisha Hainan,China,23.53,23.722,12.764,5.233
+Bandargarh,India,24.937,24.341,30.69,10.448
+Bandon Oregon,PacificUS,11.511,12.698,9.831,3.679
+Bartlett Resvr Arizona,Arizona,19.627,21.076,4.442,6.073
+Battle Cr Maryland,EastUS,13.767,9.681,1.217,3.352
+Beaufort South Carolina,EastUS,18.862,18.277,2.154,3.959
+Blue Canyon California,PacificUS,11.608,12.876,22.437,2.636
+Borinquen Puerto Rico,PuertoRico,25.481,23.762,5.281,4.175
+Bowman Dam California,PacificUS,8.808,14.64,16.474,3.128
+Brunswick Georgia,EastUS,19.78,20.206,2.092,4.148
+Buena Vista Puerto Rico,PuertoRico,22.694,24.386,3.979,4.876
+Cabo Rojo Puerto Rico,PuertoRico,26.425,23.773,4.154,6.238
+Cabo San Lucas Baja California Sur,Mexico,23.314,22.327,17.6,8.031
+Cambalache Puerto Rico,PuertoRico,25.534,23.393,1.911,5.308
+Camp Pardee California,PacificUS,16.334,17.107,29.604,3.023
+Canelo Arizona,Arizona,15.481,15.867,9.412,3.842
+Canyon Lake Arizona,Arizona,16.639,20.117,5.338,4.927
+Cape Blanco Oregon,PacificUS,11.636,11.89,9.689,3.427
+Castle Cr Arizona,Arizona,20.789,20.323,4.59,10.765
+Chandgapara,India,21.698,22.39,7.526,8.933
+Chebyyda Yakutiya,EastUS,7.379,7.532,4.817,2.867
+Childs Arizona,Arizona,18.223,17.68,4.112,8.307
+Chuzenji-ko Honshu,Japan,6.794,6.609,5.789,6.401
+Clallam Bay Washington,PacificUS,9.675,8.673,6.009,4.591
+Clearwater Washington,PacificUS,9.852,9.056,5.59,3.658
+Colfax California,PacificUS,14.145,16.346,25.757,3.086
+Crown King Arizona,Arizona,11.568,15.053,4.577,2.793
+Dannemora New York,EastUS,5.019,5.259,1.835,4.191
+Edenton North Carolina,EastUS,15.989,16.147,1.621,3.607
+Empalme Sonora,Mexico,25.303,21.042,18.799,10.9
+Frederick Maryland,EastUS,12.471,11.145,1.351,3.823
+Grayland 2 S Washington,PacificUS,10.304,11.833,6.149,3.634
+Green Island,Taiwan,26.215,20.319,26.387,7.95
+Guajataca Puerto Rico,PuertoRico,24.297,22.772,2.474,5.745
+Guanica Puerto Rico,PuertoRico,26.174,24.219,5.214,4.889
+Hainan Island 1,China,24.293,22.585,8.244,5.921
+Hainan Island 2,China,19.974,22.961,10.175,11.234
+Hainan Island 3,China,21.066,21.889,10.517,7.386
+Hainan Island 4,China,22.624,20.096,10.08,3.589
+Hainan Island 5,China,19.122,21.1,10.267,5.151
+Hainan Island - Mangrove,China,24.585,26.148,10.107,10.066
+Half Moon Bay California,PacificUS,13.484,14.173,27.328,3.202
+Hanawa-Obono Honshu,Japan,5.158,9.728,2.02,5.146
+Hasayampa Arizona,Arizona,10.408,10.53,4.488,2.561
+Higani Shrine Honshu,Japan,12.538,13.101,3.458,3.491
+Hood River Oregon,PacificUS,10.772,9.134,9.726,3.322
+Jasper Ridge California,PacificUS,14.531,16.183,30.189,2.942
+Jerome Arizona,Arizona,12.682,16.119,3.803,4.131
+Junipine Arizona,Arizona,11.076,11.271,2.679,3.167
+Kannami 1 Honshu,Japan,13.272,14.777,3.479,3.617
+Kannami 2 Honshu,Japan,12.262,8.857,3.674,3.801
+"Keka, Fiji",Pacific,25.387,24.961,2.175,5.642
+Kheri River,India,24.25,22.322,25.658,9.794
+Kidogawa 1 Honshu,Japan,12.11,8.274,4.186,4.949
+Kidogawa 2 Honshu,Japan,11.952,10.104,4.109,4.152
+Kitt Peak Arizona,Arizona,12.986,16.246,7.826,3.159
+Kiyosum Honshu,Japan,14.78,13.666,2.681,3.358
+Kogawa Hokkaido,Japan,5.963,8.102,2.918,7.105
+Kukrail Forest,India,25.368,21.26,32.114,10.096
+Kumuli,India,21.97,21.433,6.35,8.329
+Kure Beach North Carolina,EastUS,17.641,19.423,2.024,3.17
+Laittkynsiew,India,20.191,23.547,84.765,7.899
+Lake George Florida,EastUS,21.26,18.43,2.68,3.071
+Lake Placid New York,EastUS,4.399,5.346,1.676,5.428
+Lake Spaulding California,PacificUS,9.286,12.648,19.01,3.752
+Lakeport California,PacificUS,14.345,15.691,41.361,3.975
+Los Alamos New Mexico,EastUS,8.395,13.195,2.821,2.636
+Los Divisaderos Baja California Sur,Mexico,21.221,23.496,28.234,8.558
+Manas,India,22.002,22.72,51.842,11.48
+Maricao Puerto Rico,PuertoRico,21.152,24.357,3.728,4.579
+Mayyoor,India,21.156,20.018,9.994,6.2
+Mengla Yunnan,China,21.502,27.575,12.209,20.603
+Miami Arizona,Arizona,17.016,17.89,4.836,4.811
+Mocuzari A Sonora,Mexico,23.702,21.733,26.159,8.29
+Mocuzari-B Sonora,Mexico,23.69,21.736,26.159,6.325
+Monte Guilarte Puerto Rico,PuertoRico,19.334,21.993,4.195,4.389
+"Mt. Koghis, New Caledonia",Pacific,21.352,23.793,2.602,8.204
+Mt. Pocono Pennsylvania,EastUS,7.129,5.609,1.345,3.827
+Mt. Tokura Honshu,Japan,11.511,11.514,3.71,4.722
+Nagakubo Yakushima,Japan,19.419,19.521,2.296,3.35
+Namarikawa Hokkaido,Japan,7.125,9.316,1.899,5.891
+"Natua, Fiji",Pacific,25.727,23.322,2.31,6.482
+Natural Bridge Arizona,Arizona,12.859,14.826,3.676,3.37
+Nawabganj,India,25.582,20.369,30.89,9.185
+Nekko 1 Honshu,Japan,13.84,15.592,3.213,3.553
+Nekko 2 Honshu,Japan,13.839,9.817,3.204,4.187
+Nestucca River Oregon,PacificUS,9.955,9.894,6.719,3.843
+New Bern North Carolina,EastUS,16.871,16.203,1.809,3.892
+Nibetsu Honshu,Japan,10.631,9.735,1.652,6.062
+North Bend Oregon,PacificUS,11.48,12.829,9.907,3.412
+Nukabira Hokkaido,Japan,4.694,5.678,2.451,7.273
+Nuri Sonora,Mexico,23.132,17.757,26.152,5.331
+Orlando Florida,EastUS,22.153,20.905,3.388,4.025
+Pamlico Sound North Carolina,EastUS,16.738,15.848,1.612,3.144
+Parkdale Oregon,PacificUS,9.293,8.536,7.563,3.451
+Payson Arizona,Arizona,12.885,15.888,3.638,3.648
+Pingbian Yunnan,China,14.19,21.326,18.706,8.299
+Placerville California,PacificUS,14.2,13.045,23.902,2.111
+Port Orford Oregon,PacificUS,11.704,12.639,9.64,3.307
+Portal Arizona,Arizona,12.887,18.315,6.985,4.422
+Powers Oregon,PacificUS,11.776,12.197,12.24,3.319
+Prescott  AP Arizona,Arizona,13.194,14.109,4.59,3.732
+Pt. Grenville Washington,PacificUS,10.068,9.755,5.771,3.885
+Punkin Center Arizona,Arizona,19.458,18.071,4.781,8.896
+Quiriego Sonora,Mexico,23.372,20.167,23.656,7.199
+Republic Washington,PacificUS,6.76,6.196,1.577,3.065
+Rimrock Lake Washington,PacificUS,6.887,7.808,7.788,3.282
+"Riv. Bleue, New Caledonia",Pacific,22.356,24.91,2.619,8.491
+River Falls Wisconsin,EastUS,6.445,6.964,4.296,4.261
+Rongrangire,India,23.67,21.362,69.475,7.667
+Roosevelt Lk Arizona,Arizona,19.844,19.574,5.032,9.478
+S.I.E.R.C. Maryland,EastUS,13.226,10.606,1.281,3.733
+Saguaro Lake Arizona,Arizona,21.114,19.904,4.948,6.415
+Sakaerat Biosphere Reserve1 Khorat,Thailand,25.09,24.419,20.781,8.569
+Sakaerat Biosphere Reserve2 Khorat,Thailand,25.638,24.187,20.581,13.109
+San Bartolo Baja California Sur,Mexico,22.102,18.933,28.54,7.057
+Sanno-dake Kyushu,Japan,14.576,15.26,5.352,2.681
+Santa Cruz California,PacificUS,14.338,15.068,38.699,2.747
+Santa Rita Arizona,Arizona,17.139,17.157,8.627,4.745
+Santiago Baja California Sur,Mexico,23.421,21.917,29.235,8.269
+Sanze Honshu,Japan,11.906,11.513,1.9,4.68
+Satus Pass 2 SSW Washington,PacificUS,6.781,9.221,6.452,3.31
+"Seqaqa, Fiji",Pacific,25.546,22.752,3.448,6.765
+Shivpuri Temple MP,India,25.221,23.745,60.369,10.35
+Sierra Ancha Arizona,Arizona,13.284,16.161,4.355,3.391
+Sierraville California,PacificUS,8.38,11.221,9.312,3.247
+Silver Bell Arizona,Arizona,20.257,19.933,7.58,3.926
+Simmonsville South Carolina,EastUS,18.101,20.698,1.862,4.428
+Sta. Catalina Mts Arizona,Arizona,11.884,11.849,6.062,2.881
+Stroudsburg Pennsylvania,EastUS,9.822,9.21,1.339,4.987
+Suganuma Honshu,Japan,1.88,2.519,5.103,4.884
+Sunderbans,India,26.287,25.619,22.287,7.937
+Superior Arizona,Arizona,19.88,18.673,4.882,11.81
+Suranaree University Campus1 Khorat,Thailand,26.864,23.662,19.778,10.353
+Suranaree University Campus2 Khorat,Thailand,26.92,23.76,19.039,12.686
+Susua Alta Puerto Rico,PuertoRico,24.853,24.194,4.28,7.685
+Tadenoumi Honshu,Japan,4.243,4.549,5.203,5.671
+Takinosawa Honshu,Japan,10.808,11.36,1.662,5.229
+Tatsuta-yama Kyushu,Japan,16.24,13.926,5.267,2.88
+Tazawa-ko Honshu,Japan,9.849,9.56,1.73,6.928
+Teshio Hokkaido,Japan,5.449,9.53,2.21,8.829
+Thekkady,India,25.367,23.104,3.516,9.25
+Three Lynx Oregon,PacificUS,9.954,9.112,6.652,3.405
+Todos Santos Baja California Sur,Mexico,22.595,21.797,14.52,4.375
+Toga-take Kyushu,Japan,15.039,15.88,5.03,2.416
+Toro Negro Puerto Rico,PuertoRico,17.855,20.577,3.862,3.71
+Toya-ko Hokkaido,Japan,8.223,7.625,1.881,6.315
+Tres Hermanos Sonora,Mexico,24.112,21.415,29.412,6.785
+Trout Lake Washington,PacificUS,8.193,9.773,10.06,3.748
+Troutdale Oregon,PacificUS,11.503,10.366,5.237,3.166
+Tunkhannock Pennsylvania,EastUS,8.549,6.669,1.54,4.625
+Umedaira Honshu,Japan,12.634,11.086,3.792,4.024
+Valara,India,24.989,22.141,16.344,15.727
+Wanakena New York,EastUS,4.907,5.48,1.612,3.808
+Wind River Washington,PacificUS,9.502,9.685,7.02,4.188
+Wuzhishan Hainan,China,14.69,24.007,5.034,7.325
+Yakusugi 1080 m Yakushima,Japan,13.768,11.608,2.865,3.181
+Yakusugi 1350 m Yakushima,Japan,11.634,10.847,3.036,3.381
+Yakusugi 260 m Yakushima,Japan,18.057,16.729,2.324,3.16
+Yakusugi 420 m Yakushima,Japan,17.381,16.523,2.465,3.184
+Yakusugi 800 m Yakushima,Japan,15.198,14.328,2.763,3.636
+Yava Arizona,Arizona,15.891,16.453,4.307,5.831
+Zaoqing Guangdong,China,21.95,20.462,6.651,8.288
+Zawlnuyam Mizoram,India,24.314,20.674,21.0,10.2
+Zozu-san Shikoku,Japan,14.912,14.891,4.356,3.614

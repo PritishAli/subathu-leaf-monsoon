@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper and this repository."
+type: software
+title: "Data and code: fossil leaves, climate models and the wet:dry rainfall ratio"
+version: "1.0.0"
+license: MIT
+authors:
+  - {family-names: Ali, given-names: Ashif}
+  - {family-names: Spicer, given-names: "Robert A."}
+  - {family-names: Ali, given-names: Pritish}
+  - {family-names: Khan, given-names: "Mahasin Ali"}

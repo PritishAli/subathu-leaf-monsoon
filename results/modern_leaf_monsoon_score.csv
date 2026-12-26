@@ -1,0 +1,178 @@
+Sample.name,region,monsoon_asia,warm_humid,score_all,score_no_tip_shape
+12.5 km Munar,India,True,False,,
+Akagawa Spa Honshu,Japan,False,False,,
+Alamos Sonora,Mexico,False,False,,
+Amagi-toge Honshu,Japan,False,False,,
+Amarkantak,India,True,True,0.633,0.224
+Anbo-west Yakushima,Japan,False,True,0.317,0.127
+Aoba Honshu,Japan,False,False,,
+Arakawa Dam Yakushima,Japan,False,False,,
+Arendtsville Pennsylvania,EastUS,False,False,,
+Auburn California,PacificUS,False,False,,
+Avon Park Florida,EastUS,False,True,0.267,0.487
+"Baie d'Magenta, New Caledonia",Pacific,False,True,0.007,0.102
+Baisha Hainan,China,True,True,0.859,0.76
+Bandargarh,India,True,True,0.776,0.588
+Bandon Oregon,PacificUS,False,False,,
+Bartlett Resvr Arizona,Arizona,False,False,,
+Battle Cr Maryland,EastUS,False,False,,
+Beaufort South Carolina,EastUS,False,True,0.149,0.411
+Blue Canyon California,PacificUS,False,False,,
+Borinquen Puerto Rico,PuertoRico,False,True,-0.163,0.165
+Bowman Dam California,PacificUS,False,False,,
+Brunswick Georgia,EastUS,False,True,0.283,0.456
+Buena Vista Puerto Rico,PuertoRico,False,True,0.026,0.334
+Cabo Rojo Puerto Rico,PuertoRico,False,True,-0.062,0.335
+Cabo San Lucas Baja California Sur,Mexico,False,False,,
+Cambalache Puerto Rico,PuertoRico,False,True,0.112,0.316
+Camp Pardee California,PacificUS,False,False,,
+Canelo Arizona,Arizona,False,False,,
+Canyon Lake Arizona,Arizona,False,False,,
+Cape Blanco Oregon,PacificUS,False,False,,
+Castle Cr Arizona,Arizona,False,False,,
+Chandgapara,India,True,True,0.822,0.605
+Chebyyda Yakutiya,EastUS,False,False,,
+Childs Arizona,Arizona,False,False,,
+Chuzenji-ko Honshu,Japan,False,False,,
+Clallam Bay Washington,PacificUS,False,False,,
+Clearwater Washington,PacificUS,False,False,,
+Colfax California,PacificUS,False,False,,
+Crown King Arizona,Arizona,False,False,,
+Dannemora New York,EastUS,False,False,,
+Edenton North Carolina,EastUS,False,False,,
+Empalme Sonora,Mexico,False,False,,
+Frederick Maryland,EastUS,False,False,,
+Grayland 2 S Washington,PacificUS,False,False,,
+Green Island,Taiwan,True,True,0.701,0.682
+Guajataca Puerto Rico,PuertoRico,False,True,0.163,0.49
+Guanica Puerto Rico,PuertoRico,False,False,,
+Hainan Island 1,China,True,True,0.786,0.72
+Hainan Island 2,China,True,True,1.015,1.086
+Hainan Island 3,China,True,True,0.884,0.673
+Hainan Island 4,China,True,True,0.666,0.184
+Hainan Island 5,China,True,True,0.757,0.399
+Hainan Island - Mangrove,China,True,True,0.82,0.688
+Half Moon Bay California,PacificUS,False,False,,
+Hanawa-Obono Honshu,Japan,False,False,,
+Hasayampa Arizona,Arizona,False,False,,
+Higani Shrine Honshu,Japan,False,False,,
+Hood River Oregon,PacificUS,False,False,,
+Jasper Ridge California,PacificUS,False,False,,
+Jerome Arizona,Arizona,False,False,,
+Junipine Arizona,Arizona,False,False,,
+Kannami 1 Honshu,Japan,False,False,,
+Kannami 2 Honshu,Japan,False,False,,
+"Keka, Fiji",Pacific,False,True,0.293,0.53
+Kheri River,India,True,True,0.944,0.698
+Kidogawa 1 Honshu,Japan,False,False,,
+Kidogawa 2 Honshu,Japan,False,False,,
+Kitt Peak Arizona,Arizona,False,False,,
+Kiyosum Honshu,Japan,False,False,,
+Kogawa Hokkaido,Japan,False,False,,
+Kukrail Forest,India,True,False,,
+Kumuli,India,True,True,0.648,0.581
+Kure Beach North Carolina,EastUS,False,False,,
+Laittkynsiew,India,True,True,0.822,0.668
+Lake George Florida,EastUS,False,True,0.107,0.215
+Lake Placid New York,EastUS,False,False,,
+Lake Spaulding California,PacificUS,False,False,,
+Lakeport California,PacificUS,False,False,,
+Los Alamos New Mexico,EastUS,False,False,,
+Los Divisaderos Baja California Sur,Mexico,False,False,,
+Manas,India,True,True,0.629,0.389
+Maricao Puerto Rico,PuertoRico,False,True,-0.055,0.312
+Mayyoor,India,True,True,0.756,0.597
+Mengla Yunnan,China,True,True,1.211,1.303
+Miami Arizona,Arizona,False,False,,
+Mocuzari A Sonora,Mexico,False,False,,
+Mocuzari-B Sonora,Mexico,False,False,,
+Monte Guilarte Puerto Rico,PuertoRico,False,True,0.11,0.298
+"Mt. Koghis, New Caledonia",Pacific,False,True,0.47,0.914
+Mt. Pocono Pennsylvania,EastUS,False,False,,
+Mt. Tokura Honshu,Japan,False,False,,
+Nagakubo Yakushima,Japan,False,True,0.294,0.139
+Namarikawa Hokkaido,Japan,False,False,,
+"Natua, Fiji",Pacific,False,True,0.369,0.666
+Natural Bridge Arizona,Arizona,False,False,,
+Nawabganj,India,True,False,,
+Nekko 1 Honshu,Japan,False,False,,
+Nekko 2 Honshu,Japan,False,False,,
+Nestucca River Oregon,PacificUS,False,False,,
+New Bern North Carolina,EastUS,False,False,,
+Nibetsu Honshu,Japan,False,False,,
+North Bend Oregon,PacificUS,False,False,,
+Nukabira Hokkaido,Japan,False,False,,
+Nuri Sonora,Mexico,False,False,,
+Orlando Florida,EastUS,False,True,0.161,0.395
+Pamlico Sound North Carolina,EastUS,False,False,,
+Parkdale Oregon,PacificUS,False,False,,
+Payson Arizona,Arizona,False,False,,
+Pingbian Yunnan,China,True,False,,
+Placerville California,PacificUS,False,False,,
+Port Orford Oregon,PacificUS,False,False,,
+Portal Arizona,Arizona,False,False,,
+Powers Oregon,PacificUS,False,False,,
+Prescott  AP Arizona,Arizona,False,False,,
+Pt. Grenville Washington,PacificUS,False,False,,
+Punkin Center Arizona,Arizona,False,False,,
+Quiriego Sonora,Mexico,False,False,,
+Republic Washington,PacificUS,False,False,,
+Rimrock Lake Washington,PacificUS,False,False,,
+"Riv. Bleue, New Caledonia",Pacific,False,True,0.435,0.832
+River Falls Wisconsin,EastUS,False,False,,
+Rongrangire,India,True,True,0.688,0.463
+Roosevelt Lk Arizona,Arizona,False,False,,
+S.I.E.R.C. Maryland,EastUS,False,False,,
+Saguaro Lake Arizona,Arizona,False,False,,
+Sakaerat Biosphere Reserve1 Khorat,Thailand,True,True,1.012,0.877
+Sakaerat Biosphere Reserve2 Khorat,Thailand,True,True,1.021,0.699
+San Bartolo Baja California Sur,Mexico,False,False,,
+Sanno-dake Kyushu,Japan,False,False,,
+Santa Cruz California,PacificUS,False,False,,
+Santa Rita Arizona,Arizona,False,False,,
+Santiago Baja California Sur,Mexico,False,False,,
+Sanze Honshu,Japan,False,False,,
+Satus Pass 2 SSW Washington,PacificUS,False,False,,
+"Seqaqa, Fiji",Pacific,False,True,0.548,0.77
+Shivpuri Temple MP,India,True,False,,
+Sierra Ancha Arizona,Arizona,False,False,,
+Sierraville California,PacificUS,False,False,,
+Silver Bell Arizona,Arizona,False,False,,
+Simmonsville South Carolina,EastUS,False,True,0.266,0.488
+Sta. Catalina Mts Arizona,Arizona,False,False,,
+Stroudsburg Pennsylvania,EastUS,False,False,,
+Suganuma Honshu,Japan,False,False,,
+Sunderbans,India,True,True,0.668,0.501
+Superior Arizona,Arizona,False,False,,
+Suranaree University Campus1 Khorat,Thailand,True,True,0.803,0.526
+Suranaree University Campus2 Khorat,Thailand,True,True,0.852,0.629
+Susua Alta Puerto Rico,PuertoRico,False,True,0.057,0.354
+Tadenoumi Honshu,Japan,False,False,,
+Takinosawa Honshu,Japan,False,False,,
+Tatsuta-yama Kyushu,Japan,False,False,,
+Tazawa-ko Honshu,Japan,False,False,,
+Teshio Hokkaido,Japan,False,False,,
+Thekkady,India,True,True,0.696,0.695
+Three Lynx Oregon,PacificUS,False,False,,
+Todos Santos Baja California Sur,Mexico,False,False,,
+Toga-take Kyushu,Japan,False,False,,
+Toro Negro Puerto Rico,PuertoRico,False,False,,
+Toya-ko Hokkaido,Japan,False,False,,
+Tres Hermanos Sonora,Mexico,False,False,,
+Trout Lake Washington,PacificUS,False,False,,
+Troutdale Oregon,PacificUS,False,False,,
+Tunkhannock Pennsylvania,EastUS,False,False,,
+Umedaira Honshu,Japan,False,False,,
+Valara,India,True,True,0.862,0.726
+Wanakena New York,EastUS,False,False,,
+Wind River Washington,PacificUS,False,False,,
+Wuzhishan Hainan,China,True,False,,
+Yakusugi 1080 m Yakushima,Japan,False,False,,
+Yakusugi 1350 m Yakushima,Japan,False,False,,
+Yakusugi 260 m Yakushima,Japan,False,True,0.39,0.077
+Yakusugi 420 m Yakushima,Japan,False,False,,
+Yakusugi 800 m Yakushima,Japan,False,False,,
+Yava Arizona,Arizona,False,False,,
+Zaoqing Guangdong,China,True,True,0.973,0.913
+Zawlnuyam Mizoram,India,True,True,0.851,0.56
+Zozu-san Shikoku,Japan,False,False,,

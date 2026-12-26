@@ -1,0 +1,31 @@
+{
+  "all": {
+    "sites": 50,
+    "sites_monsoon_asia": 27,
+    "correct": 49,
+    "wrong": [
+      "Seqaqa, Fiji"
+    ],
+    "subathu_low": 0.5904674070189004,
+    "subathu_high": 0.8412247315018909
+  },
+  "no_tip_shape": {
+    "sites": 50,
+    "sites_monsoon_asia": 27,
+    "correct": 40,
+    "wrong": null,
+    "subathu_low": 0.1789423770369596,
+    "subathu_high": 0.4396628327381934
+  },
+  "modern_nearest_distance_p95": 3.6442376752359023,
+  "leaf_size": {
+    "subathu_small": 76.47058823529412,
+    "asia_small_mean": 30.511148148148145,
+    "asia_small_max": 69.392,
+    "subathu_attenuate": 9.411764705882353,
+    "asia_attenuate_mean": 68.85255555555555,
+    "asia_attenuate_min": 39.286,
+    "subathu_acute_teeth": 1.1764705882352942,
+    "asia_acute_teeth_mean": 13.485407407407408
+  }
+}
